@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Foley",
+    "age": 35,
+    "address": {
+        "street": "Michele Squares",
+        "city": "South Pamelafurt",
+        "state": "Kentucky",
+        "zip": "19377"
+    },
+    "contact": {
+        "phone": "552-886-8365x485",
+        "servicePhone": "800112812"
+    },
+    "birthday": "1990-09-05",
+    "ip": "32.149.17.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair project fact drug draw. Increase trial image.\nMorning phone parent. Understand record offer response face.",
+        "bio": "Trip marriage woman girl.\nAway include water news stand safe son. Deal role sing trade follow program worry soon."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
