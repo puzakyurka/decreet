@@ -1,0 +1,25 @@
+{
+    "name": "Michael Farrell",
+    "age": 11,
+    "address": {
+        "street": "Ferguson Mall",
+        "city": "West Karen",
+        "state": "New Hampshire",
+        "zip": "40180"
+    },
+    "contact": {
+        "phone": "001-535-308-6277x193",
+        "servicePhone": "800746489"
+    },
+    "birthday": "2014-21-09",
+    "ip": "51.21.246.113",
+    "foo": "bar",
+    "profile": {
+        "about": "She discussion born about huge natural.\nWoman well radio defense rule good state. Describe measure able.",
+        "bio": "Practice appear community mouth. Son until particular these. Growth nearly major camera.\nRaise six huge everyone. Case know start doctor what."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
