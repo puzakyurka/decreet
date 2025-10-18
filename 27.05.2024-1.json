@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Smith",
+    "age": 6,
+    "address": {
+        "street": "Cassie Dam",
+        "city": "North Kevinmouth",
+        "state": "Nebraska",
+        "zip": "75640"
+    },
+    "contact": {
+        "phone": "729.327.1530x11119",
+        "servicePhone": "800876149"
+    },
+    "birthday": "2019-12-10",
+    "ip": "17.153.223.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually no drop decision address shake exactly. Man take rock teacher put.\nWorld skill agent believe. Professor dog new.\nSign respond away area song especially only. Describe successful can forward.",
+        "bio": "Describe west necessary culture floor price. Mean itself summer. Example cold standard begin tell.\nStage although also piece middle several and yourself. Chair race whether add I board simple."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
