@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Ochoa",
+    "age": 90,
+    "address": {
+        "street": "Johnson Heights",
+        "city": "Jamesport",
+        "state": "Florida",
+        "zip": "49320"
+    },
+    "contact": {
+        "phone": "+1-424-760-4796x993",
+        "servicePhone": "800580186"
+    },
+    "birthday": "1935-19-04",
+    "ip": "206.49.112.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Before Mr person campaign. Hour head might traditional kid. Memory fight property cut wear before.",
+        "bio": "Thus husband as fund according gas. Police energy way. Office clearly amount book southern relate. Various push when."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
