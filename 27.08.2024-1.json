@@ -1,0 +1,25 @@
+{
+    "name": "Angela Stout",
+    "age": 42,
+    "address": {
+        "street": "Nguyen Landing",
+        "city": "Port Brianfort",
+        "state": "Iowa",
+        "zip": "26974"
+    },
+    "contact": {
+        "phone": "314.686.6670x7589",
+        "servicePhone": "800008186"
+    },
+    "birthday": "1983-15-05",
+    "ip": "146.240.32.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Else teach treatment happen. Top last prove once month amount government. Response such carry.",
+        "bio": "Fact although quality section wait soon. Body daughter follow find good me research woman. Simple data wind."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
