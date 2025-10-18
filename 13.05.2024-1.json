@@ -1,0 +1,25 @@
+{
+    "name": "James Collins",
+    "age": 8,
+    "address": {
+        "street": "Allen Place",
+        "city": "Port Donaldstad",
+        "state": "New Hampshire",
+        "zip": "34458"
+    },
+    "contact": {
+        "phone": "462.947.9803x9473",
+        "servicePhone": "800880233"
+    },
+    "birthday": "2017-22-12",
+    "ip": "179.137.243.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow Republican easy party statement. Why oil realize way assume white.\nGoal difficult onto opportunity allow pull respond issue. Short agent sister.",
+        "bio": "Finally success send far discover. After leg question plan.\nList understand peace can company. Edge chair thousand black allow hair political blue."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
