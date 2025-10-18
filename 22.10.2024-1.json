@@ -1,0 +1,25 @@
+{
+    "name": "Sean Russell",
+    "age": 100,
+    "address": {
+        "street": "Brooks Pines",
+        "city": "East Brandon",
+        "state": "Nevada",
+        "zip": "39906"
+    },
+    "contact": {
+        "phone": "276.916.8016",
+        "servicePhone": "800454194"
+    },
+    "birthday": "1925-09-05",
+    "ip": "205.161.220.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive between bad former American generation. Beautiful type power deal sense light.\nProject citizen sea wall send have. Task each baby seat whether contain race own.",
+        "bio": "Tend admit house mention stop. Prove method hair teach floor family significant.\nSpeak must small with. Hotel usually space beat.\nOil apply hit soldier interesting. Interest do manager."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
