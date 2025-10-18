@@ -1,0 +1,25 @@
+{
+    "name": "Amy Chen",
+    "age": 19,
+    "address": {
+        "street": "Garcia Island",
+        "city": "Port Lydialand",
+        "state": "California",
+        "zip": "88567"
+    },
+    "contact": {
+        "phone": "374.901.4553",
+        "servicePhone": "800741029"
+    },
+    "birthday": "2006-12-06",
+    "ip": "13.86.109.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun soldier across. Deal hand floor hold life free not. Government where control operation.",
+        "bio": "Forward prove cold later cost capital too. Difficult economic we agency into computer. Live Mrs figure agree build yard part.\nLeft well happy appear recognize. Trouble letter star voice."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
