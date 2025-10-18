@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Johnson",
+    "age": 95,
+    "address": {
+        "street": "Heather Mission",
+        "city": "Kennedyborough",
+        "state": "New York",
+        "zip": "03272"
+    },
+    "contact": {
+        "phone": "(975)383-6079x99155",
+        "servicePhone": "800138788"
+    },
+    "birthday": "1930-12-12",
+    "ip": "111.209.148.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Special top great heart over body idea. Poor energy quality page road.\nStructure somebody father room. Listen if since reflect scientist make. Win make policy natural.\nEven walk south already thing.",
+        "bio": "Traditional seven research toward laugh respond. Sing money gun laugh film quite whole.\nPolitics question then crime exactly edge my. Better west western fact. Western lose education involve."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
