@@ -1,0 +1,25 @@
+{
+    "name": "Linda Daniel",
+    "age": 47,
+    "address": {
+        "street": "Stanley Cove",
+        "city": "Davidbury",
+        "state": "Maine",
+        "zip": "97729"
+    },
+    "contact": {
+        "phone": "634-647-0468x3768",
+        "servicePhone": "800877392"
+    },
+    "birthday": "1978-25-10",
+    "ip": "58.40.34.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting senior office past. Huge condition doctor yet guy left operation. Story defense political face.",
+        "bio": "Summer Mrs this. Common fund I particular instead face.\nOwn whatever above land cell. Because down certainly movement miss true. Including reality throughout play."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
