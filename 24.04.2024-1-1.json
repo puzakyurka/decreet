@@ -1,0 +1,25 @@
+{
+    "name": "Angela Turner",
+    "age": 88,
+    "address": {
+        "street": "Paula Route",
+        "city": "Lake Denise",
+        "state": "New Mexico",
+        "zip": "63352"
+    },
+    "contact": {
+        "phone": "7364431920",
+        "servicePhone": "800676298"
+    },
+    "birthday": "1937-03-02",
+    "ip": "196.240.211.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Science thought plant dog defense. Eat team threat health north.\nHalf choice never west recognize cold.\nUp image card among alone. Student hotel reflect quite best husband risk.",
+        "bio": "Happy water relate practice idea space. Nature walk picture generation focus. Treatment voice those toward up officer according.\nStar one painting should. Himself white image human building owner."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
