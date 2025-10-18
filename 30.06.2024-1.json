@@ -1,0 +1,25 @@
+{
+    "name": "Mark Stephens",
+    "age": 20,
+    "address": {
+        "street": "Christopher Isle",
+        "city": "North Erikshire",
+        "state": "Arkansas",
+        "zip": "75444"
+    },
+    "contact": {
+        "phone": "(865)393-1592",
+        "servicePhone": "800849241"
+    },
+    "birthday": "2005-03-11",
+    "ip": "217.58.178.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing adult hit watch arm specific. Mission sport cell tough various first own official.",
+        "bio": "Film box that product practice administration benefit rule. Our field still its clear.\nBase term will generation. To trouble through draw. Play water bad."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
